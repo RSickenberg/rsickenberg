@@ -1706,15 +1706,15 @@
                 
                   <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                 
-                  <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                  <rect class="day" x="15" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                 
-                  <rect class="day" x="30" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                  <rect class="day" x="30" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                 
-                  <rect class="day" x="45" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                  <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                 
-                  <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                  <rect class="day" x="60" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                 
-                  <rect class="day" x="75" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                  <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                 
                   <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                 
@@ -1728,7 +1728,7 @@
                 
                   <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                 
-                  <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                  <rect class="day" x="180" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                 
                   <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                 
@@ -1758,7 +1758,7 @@
           </h2>
           <div class="field">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/></svg>
-            2166 Commits
+            2167 Commits
           </div>
           <div class="field">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M2.5 1.75a.25.25 0 01.25-.25h8.5a.25.25 0 01.25.25v7.736a.75.75 0 101.5 0V1.75A1.75 1.75 0 0011.25 0h-8.5A1.75 1.75 0 001 1.75v11.5c0 .966.784 1.75 1.75 1.75h3.17a.75.75 0 000-1.5H2.75a.25.25 0 01-.25-.25V1.75zM4.75 4a.75.75 0 000 1.5h4.5a.75.75 0 000-1.5h-4.5zM4 7.75A.75.75 0 014.75 7h2a.75.75 0 010 1.5h-2A.75.75 0 014 7.75zm11.774 3.537a.75.75 0 00-1.048-1.074L10.7 14.145 9.281 12.72a.75.75 0 00-1.062 1.058l1.943 1.95a.75.75 0 001.055.008l4.557-4.45z"/></svg>
@@ -1841,7 +1841,7 @@
                 <div class="field ">
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M2.75 1.5a.25.25 0 00-.25.25v12.5c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V4.664a.25.25 0 00-.073-.177l-2.914-2.914a.25.25 0 00-.177-.073H2.75zM1 1.75C1 .784 1.784 0 2.75 0h7.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V1.75zm7 1.5a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0V7h-1.5a.75.75 0 010-1.5h1.5V4A.75.75 0 018 3.25zm-3 8a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z"/></svg>
                   
-                    3.26m added, 4.31m removed
+                    3.16m added, 4.30m removed
                   
                 </div>
             
@@ -2121,8 +2121,8 @@
                 </div>
               
                 <div class="entry">
-                  <span class="value">7</span>
-                  <div class="bar" style="height: 19.444444444444446px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                  <span class="value">6</span>
+                  <div class="bar" style="height: 16.666666666666664px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                   13
                 </div>
               
@@ -2139,8 +2139,8 @@
                 </div>
               
                 <div class="entry">
-                  <span class="value">5</span>
-                  <div class="bar" style="height: 13.88888888888889px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                  <span class="value">6</span>
+                  <div class="bar" style="height: 16.666666666666664px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                   16
                 </div>
               
@@ -2200,43 +2200,43 @@
                 
                   <div class="entry">
                     <span class="value">2</span>
-                    <div class="bar" style="height: 2.1739130434782608px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                    <div class="bar" style="height: 2.2222222222222223px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                     Sun
                   </div>
                 
                   <div class="entry">
-                    <span class="value">7</span>
-                    <div class="bar" style="height: 7.608695652173914px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                    <span class="value">8</span>
+                    <div class="bar" style="height: 8.88888888888889px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                     Mon
                   </div>
                 
                   <div class="entry">
-                    <span class="value">46</span>
+                    <span class="value">45</span>
                     <div class="bar" style="height: 50px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
                     Tue
                   </div>
                 
                   <div class="entry">
                     <span class="value">13</span>
-                    <div class="bar" style="height: 14.130434782608695px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                    <div class="bar" style="height: 14.444444444444443px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                     Wed
                   </div>
                 
                   <div class="entry">
                     <span class="value">15</span>
-                    <div class="bar" style="height: 16.304347826086957px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                    <div class="bar" style="height: 16.666666666666664px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                     Thu
                   </div>
                 
                   <div class="entry">
                     <span class="value">4</span>
-                    <div class="bar" style="height: 4.3478260869565215px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                    <div class="bar" style="height: 4.444444444444445px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                     Fri
                   </div>
                 
                   <div class="entry">
                     <span class="value">1</span>
-                    <div class="bar" style="height: 1.0869565217391304px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                    <div class="bar" style="height: 1.1111111111111112px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                     Sat
                   </div>
                 
@@ -2272,55 +2272,56 @@
             <div class="tracklist">
               
                 <div class="track">
-                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAMEBQcC/8QAKBAAAQQBAgUDBQAAAAAAAAAAAQACAxEEEjEFEyEiQVFhcRQygaGx/8QAGQEAAgMBAAAAAAAAAAAAAAAAAgMAAQQF/8QAHREAAwADAQEBAQAAAAAAAAAAAAECAxExIUEEEv/aAAwDAQACEQMRAD8A4KwpE+Tpk0sIob+6a1yn5bWMlMnUVQWyqevAvfg6HL1O7wA3xSpbMxw7XBYzTYIC3o8eKLg7S6Qc4uB0ub3X8+BSk234OxTWRPXwTeo7oQygPdCaCSNPRMzMsyYLYqH3BJBoWvUM7IXHU0uvpZNV8VskUBFa2ubF4WC/La7lvAdsG+pXQ/qYcrFw4M/GifK9nLcTHTrAq/UHyufT5XJkYcUhhrrpAr9LR4Zxt75IW5RFRvtsldW3/Qri1Ph0fw58WFuH1i5WmKSSM7scWoXrjMjHcRndEQWOdY/IQj/oxZNTbSIWkeFPknuG1oQl1wyslKpw9JjcHAXaEIZ6XPSlzwB7oQhMDbP/2Q==" width="32" height="32" alt="" />
+                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgABAAMBAQEAAAAAAAAAAAAAAAECBQMGB//EAC0QAAEEAAQCCQUBAAAAAAAAAAEAAgMRBAUSITFxBhMiQVFhYoGhFCMyUpGx/8QAGAEBAQEBAQAAAAAAAAAAAAAAAAECAwT/xAAeEQACAgEFAQAAAAAAAAAAAAAAAQIREgQTMVFxkf/aAAwDAQACEQMRAD8A+E5Tl2Qz9FsXicbjjHmbXO0M1gFprsAM4vDjsXCtFb3e1cywXR7DamR4qd7nt+2+N7ZA0+oD/L915m1LQXfiCT5BC02WmaxsrxG8vYD2XEabHLuVAhsbGweSWhODozq+qk1aus20Vw87Rc7RAdsLLHE7VJC2U9wcTXwtB2aQvYWS4CMHxjkc34Br4WVSHc2VhwTdnohqZwjgqrxGgcZh3OAkwofHVaXSuu/EHiOSiafL3sIiy97H/t9QSP4Qs+lIsb2UwG/LpfEWmEd3EXj0uHD370VSEWkcJPJ2LUh7gKs0iKkuhqdfE2hc48XGuaIhbIREQh//2Q==" width="32" height="32" alt="" />
                   <div class="infos">
-                    <div class="name">Be There</div>
-                    <div class="artist">Krewella</div>
+                    <div class="name">Ferrari</div>
+                    <div class="artist">James Hype &amp; Miggy Dela Rosa</div>
                     
                   </div>
                 </div>
               
                 <div class="track">
-                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAgIDAQAAAAAAAAAAAAAAAAcFCAIEBgn/xAA2EAABAgUCAwQGCwEAAAAAAAABAgMABAUGERIhBxNBFCIjMRUWQlFhwTIzNFVxgYSRkpSx0v/EABkBAAMBAQEAAAAAAAAAAAAAAAECBQMABP/EACQRAAEEAQMEAwEAAAAAAAAAAAEAAgMRBAUhMRNBUWEGgaHR/9oADAMBAAIRAxEAPwBC3VcNZZuWrNtVWfS2mbdSEiYWAAFnA84i2rjrSlpC6zUUpJGVdoWcD3+cZ3ay4u660UIWoCdeGUpJ31mHpwi4YychSZar12UTM1B9IcbadTlDKTuNjsVY338swWglSM/Ox9NxxLI2/AHdJc1arBkuivVYp2wcu4I676o0XLjrQdUlFaqKkAkBXPWNQ9+M7Rch52XZbKHihLeMaSNsfhCW4vWjQJyQeqdB0S9Tb7y2GWlBD464AGArrt5wxZSjad8ljy5RFJCW3weR97JZ2tcFZdualNuVWfWhU20lSVTCyCCsbYzBEdaLTiLsovMQsAzrO5BGe+mCFCtZsLC4bKwvDwTJk6iJDt4HrU923kdq+z8xrOnld3ONeeuPyh3yMgZdhpLzk26sOEuFT76iU9MZMUNvN1xu8a6ELWkCoP7AkA+IqGDKcWKs3Y8tIqD0vMNJ5Kp8HvLQBhIQD7WNiroBnzMM0gcpNSx5pOmYRfY71Xv8ViH+IdEkbuTbLsy+xOLShpCn9Z8Y5OgqBwFFJTge8x2Ew860SZVEysEOkpXryFD6IGD5Hf8AePPGdn35uY5q3FbKKkjJ2Oc5+J+J3hinjHW3rRmaNNJDk062GUz2ohYQdlZHVWNs/OCH+V58rTZmhnQ34vtXv+pjcRRPFVsmo+kgn0tIdnDhnMfV+Lzud3OZzM6dG+NWdsQQibNdW5eNBStxah6QY2KiQPETBGaqzsshd5dNhz0tcNYqb0hPTmueeWhlqTdOMuKI9nB/zeOMqNAuioPlbtBq6UAdxAknMAfxgggrZjjW61fU64PuSr/0Xf8AmMV2hcQxpoNXV+hdHyggjlpambKta4GrvoS3qDVUNon2FKUqTcASA4kkk6dhBBBASO5X/9k=" width="32" height="32" alt="" />
+                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAUGBwT/xAAwEAACAQMDAgMIAAcAAAAAAAABAgMABBEFEiEGMRMiQQcUMmGBkaHRFSNDUXGxwf/EABgBAQEBAQEAAAAAAAAAAAAAAAUGAwIE/8QAIREAAgIDAAEFAQAAAAAAAAAAAQIAAwQRIQUSEyNBgTH/2gAMAwEAAhEDEQA/AFnT0skuvaeskspLzKMeMD6j0Fav01E1x1Pf2tvK0cvuyTFh2GH7EfMGs26JZ11lGmgQbIpJF5X4gpI7c1a6D1Ouk67qLm2W6v5ooo41RsbQPiJx2GR688UZiVvbeFTpEUzHWuli3BLwxutw/i3xi2nBUrxnzfsfapT2rwSw6LZxzTs/iTHB37cYT88802g9oPhs/v2jSoqkAvFJ3+jAf7qd9onUGndRHS4tPumAjZmnhPlkTtgsORjAOMGlM6qyuolhyF4DLZcAp2ZK67Pu0rT3uHAukTaV8UrlDyp4+tFKNWu2urh5VYhewxIBx6elFT4II7KAgg6G5z9OTKNVZwzeSCVjyuMBTntzTK0uLbpvp+PUr24Uapfn3iZsjcN2CFH9gAaTdOzuq6s6wq9x/Dp1gQ7fO7DaB9iT88VE9WJNdRqbydyUURhC5GNox6cVQ+GT5GI6dQTy22RV/gmvWOvjUtL3xzKUOSzk53DcRnNTOrWv8/SNT8QRRyXkkW4eo8I7R255/wA1nmmXFzo/TcPhzbrW6LI2TkxPuOO3OCPzVBNqgvfcbIODFDOxjbPAYR8fTj817Mu85FfoUcG9/k58XQmO7NYenWv2UrXCkjMjbuwG9f1RXOLpXiib4Sw5GVBH3FFSh5yOMNHWojivQSF8+cY5kU/8qa6xmIuLZkJwy8jcDzn5UUU54xiMgQ7NUe1G2jxwXfS5sbhSN4cB96jad2QeRng1N9PX3halDDcjMscuCue5Bx60UVrSxGRan12Y3IPRW33yaaJklIaI7W5/rL+qKKKAJO4x7az/2Q==" width="32" height="32" alt="" />
                   <div class="infos">
-                    <div class="name">Giving In (feat. Mees van den Berg)</div>
-                    <div class="artist">ElementD</div>
+                    <div class="name">Be Mine</div>
+                    <div class="artist">Ofenbach</div>
                     
                   </div>
                 </div>
               
                 <div class="track">
-                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAgMAAwAAAAAAAAAAAAAAAAUBBAYCAwf/xAAtEAABAwMDAwEHBQAAAAAAAAABAgMEAAUREiExBhNhQRQiMlFicZEVQoKx4f/EABkBAAIDAQAAAAAAAAAAAAAAAAECAAMFBP/EABsRAAMBAAMBAAAAAAAAAAAAAAABAhEDEiEx/9oADAMBAAIRAxEAPwDM3243MXq4pTcZyQJTuAJC8Aaz5qou9T22gg3GdrV6+0r5/NPr1FC+oJaQnZclzO31mlc61truDTSV7nJOnhA9STW/i6/DJ16KmbvdnFLAuc/CTx7Qvj803RcbgpoKTcJ6FgDIMhe/nmlzzLdudL8JRcP1Db5U5sjKpcdL84awpRCVZ97ztxikSQ9N4c7PKupvluCrhOUlUhvIL6yMah5orR2OOwm6QgCkp7yNJPPI2ooXM6SG8JukF39XlOMqClF9w4/lSPql7U620hJAS1lYB9c0/ushTd1mKRHlLJedwUtK23PrjxSd2LIuEp3Wh/WUg6Ck6gk8E/IbH8UHazGyKfdM4mMVJKQlW5+EIP3xmtH08w25DWkIS0pBxo34PrvTWzWaTGQ1Kdb/AHgDWFA5BOTxg4H+VE0SpF5Mh5x51GcJbSkgA8eoFVLkSbHpahjZLE6uXGeQtJ0PI1DPPvCim/Tc1kuR0tpUtIe0FaElQCsjIJHBHmijXIhVLR4/fI/UYv1y7Ma5doyXdJSy7xrOMYGMYqkprqoOa0RrjnYElh3JH3oop1Xg+ellR6lLBHYvOojjtO4/qqLzHUUlAQ9CvOlHwe698vAooqdgYdfSDF+t9/gNx7RdmY65bRcPbd0/GMk7YxiiiiueqelylH//2Q==" width="32" height="32" alt="" />
+                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAUHBgQB/8QAMBAAAgEDAgUBBwMFAAAAAAAAAQIDBAURAAYSEyExQWEHFCJCUYGxFXGhFiNykfD/xAAYAQACAwAAAAAAAAAAAAAAAAACAwABBP/EAB0RAQEAAgIDAQAAAAAAAAAAAAEAAhEDITFBURP/2gAMAwEAAhEDEQA/AI3tUW3ntLX1TQVSzo0J4cgAHLZ6+f28eurttTc9tqLTFBV1JjmUkAsjKXXJ6gdv51FNs09lrEgjuFQlHNx8XGzFg32C9D+5xqs7ev8AtKZ6Oy071FWWzG0rFx8Kglj4AJ9BqzF0pNU6G7ZdsWm+RLU09yHCjt1ZMqz9gMtjJ9NTrcNls9srZUqKr3qsOeGKPqvnvjPp5HbWjrt5WiK1UYt6qLd75JTpTxkiSKM8PxYJ6j6dep86Re0Kbbf6u62RGhgijQ8CIf7z/NxHPT7aTjxZZbfE85TDQ92Rvv6ZxxJQFkqM8LR5wB075+v/AHTRp/srbNBft1sa3iFCymVY1bBf6Akdho0f5vuF5j0SGgtdNURxxvzSM5xxY76s/s/2LYo6Keo5brUrC/BM8hPLZlILAds41LbVPSqVY0R4sAfDO/4ORqgpWVlRYjT2aolo5ZEaN1fDq4YEYzjI+2tWj5ZFftLtrcv+pLdRVsqyW161OahGA4UnBP8Av6+dNt5+7XHctQ1vVViiXlEYwqlfP3/OsnNBLSSyFgwmppuFwPlOen8g6rVhkpRYmqBa4oaSVuYqwRFy48MzHufQdtBvpI3yNzezqSqtsURjelSuFI55MvzIW6HK+dGvKL3Kgt95ua1Ey1NSi0qRyIEaPz8AJzjRqUs7aqaVSmYnGAO6nVI2sI4eEujA/wCJGjRp3qTlZqi2bW3C77lmuUISOsRhCyrhS/FkNgdemPzp37N7Zc6G0VFDdUZEic8leHsD1PXz10aNLCJXUu3TZaZqlpmpg8vYOVydGjRqkIsXq//Z" width="32" height="32" alt="" />
                   <div class="infos">
-                    <div class="name">Thrive</div>
-                    <div class="artist">Yoe Mase</div>
+                    <div class="name">Losing Grip</div>
+                    <div class="artist">Avril Lavigne</div>
                     
                   </div>
                 </div>
               
                 <div class="track">
-                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAcFBggBBP/EAC0QAAECBQMCBQMFAAAAAAAAAAECAwAEBRESBiExB0ETMlFxgRRhoRYiQnKC/8QAGgEAAQUBAAAAAAAAAAAAAAAABAECAwUGAP/EAB8RAAICAwEBAAMAAAAAAAAAAAECAAMEERIxIRNxwf/aAAwDAQACEQMRAD8AUukdKOV+k1d9xOKpCVLycU+c7mx+AfmK8aGpx7w0goWf4q23jQvTKmtyshVUtjILZAKRwsYr2i50LpvSNUNpmpuWLLSSN08qP2jQI1VOy/ggWPnVWhQvrfyZOSlVPqLbb9IkUqy4Ulza/wDuOS9DfVV5mTwPipucbfMbnnul+lJ2WaZmaalwtJxS4VHMD3iha46Xty1dl6nSi22vnNQ3UUpACVfAMF4edhu3GiP3JsilnG6vZkKp01xtw5A37wQ1tU0FLc64pTYQp5wgZeVPuYIsbsLHZtkytXJuQcsh2I2dKykrTG2mpdQVm5d4h0ELaxNrb2G55hxaHLJ01KKYKVIORuDfue8YxoOonGpm4+p+mFsWmkhIvfmxBHB/EObpl1TptKcXJTZqi23CCUuNhQbPqLDiMpchsT4fsti670F1ND8xEarS2qiTHi4hIAIKjaxir0LqNIzb2on5txDdPkZhtEssedxCm0knH+xIhca46vyVUfXIy6ZiVl0HZaiAVH1IsdvaBKq26B81HrZwQwkbrmUampeaSixcS4hSCNwqyTlb132+IIqE5WlqaKpV8K7eI0QT+N+/eCDjkPv2da35W6IitpOoEsuth9lS0DlKV2v6bj7xYP1dKtqKhILKj5bvn9u3tvvvBBAS2tE5EkpTXEizJNBVPLrxVdwh8oytwCALcd48VR1hSXs1P0dSgSbWmlcW44+YIIf2TE4EX71WdLq1IcUlP2FoIIIiLGKBP//Z" width="32" height="32" alt="" />
+                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAgIDAQAAAAAAAAAAAAAAAAcFCAQGCQL/xAA1EAABAwMCAwQHCAMAAAAAAAABAgMRAAQFBiESE0EHMVFhCBQVFiNSkRciJCczVWJxY5Kx/8QAGAEAAwEBAAAAAAAAAAAAAAAAAQIDBAX/xAAiEQACAgEEAQUAAAAAAAAAAAAAAQIRAxITITEEIjJBUfD/2gAMAwEAAhEDEQA/AEJi8Ze3pQ4bbIm0VMvW9qp3ceEQDvt37VK+7aOKeVqGI/aVTP8AvVqPRoT+UGL3P69x1/yqpqcsnuKvrUXlp0V0cWc/k6elJ5jOeSekYtR6n+XhH18t/C9OtBCzyc+pQJ4U+yiJHjPHtV3PefGqvrq1fedt1tX6cckuAnmvKSFAJidvMxUs9blPeszQ30uwvC0c+spjbmzUVJtsgmzEfFuLZTW56HvA3896KtZ6RgH2V5OFEw+wCJmDzBRVIzUlYjg1wKLsz7TMxpPST+MsFW/KWVqY42uIocUoSqeu07Haaauie1G1wvZ6lDq/Xc2l5R9XVKOIKXE8QBHdvFILT+AuMhgba6YcSG+NXFKVEiDHQUwcT2Z3uQxXtC2yVqG09FJWFT12isebJjj26NWLnhrgama5D+mXc2H7dq8F+L8ISuQHEggQSN/pW53WXtchpi4W3dI567AOkcXCoFbZKT/Zg93hSCd7PNRKx4u3c4yMam49VKfiGCesR3Vnr7HL5ayg5+zJQkH7yVxHSucmoe+fZu8icJpKC6/UKDKZ25Z0plcepS3EZBbK3FLWTCkKmd+p8aKNc4dzHWtykOB5tlxKSsNqSCZ8xRXcw1KNo5WWXqNStszkrW2SxbZC5ZYEw2hwhO+52/us1jVWoLVrlW+ayLbfypuFAf8AaKKbRF9ommyXXra5VhBaHKalL4HHByEsc35uCJifOfOolWrdRLJK87kjIg/iVbj60UUNuD+A6n9kXdZK8uGFtv3TziFq4lBayZPifOiiinSoWz//2Q==" width="32" height="32" alt="" />
                   <div class="infos">
-                    <div class="name">Million Miles</div>
-                    <div class="artist">Mark Sixma</div>
+                    <div class="name">Hero</div>
+                    <div class="artist">AFROJACK &amp; David Guetta</div>
                     
                   </div>
                 </div>
               
                 <div class="track">
-                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAYHBQEE/8QALxAAAQMDAwMCBAYDAAAAAAAAAQIDBAAFEQYSIRMxUQdBFCJhcRUjJIGh8FKRsf/EABgBAAMBAQAAAAAAAAAAAAAAAAIDBAEF/8QAHxEBAAICAgMBAQAAAAAAAAAAAQACAyEREgQxQSJR/9oADAMBAAIRAxEAPwCMS5HUHBIP3ph0825D01d3nWyH97bKUKGflWQs8efy693pZp8XfU7ankJW3GaW/sV2UoDCc/TJrW0np+VdNVtw5Cf0k5TLhPsQN387Sqt8PHWwvPqd7Nm2L9k31fentQ6nnXiUEpflOb1pTwBgAYA8YFNMph2b6ZNOR0KVIcmIj7PdaUhS+PPJ7VYTojQ7d+ZsEqwTX5WBHeuSVOdJLqkZBJBwCSfcAD7UjeoltMC8qs9hjlEOBKecIT2SrakAf3zV2E01trU4XkV7XE3IoUqBKVAhSSQQRgg0VV/XGytpuFivjDSEG8W9t5/YMBToAClY8kFJoqK35Umh23E1VyWzG/TSHmZCeUONnB+xp99NdZ3Nd/061dkMrhxZACZJb2qQChaQkqHBGV+4/epixHcWdw6QGcYW4lP8E1QYV1fRox63/DwS0XNxWQnfnH+RPakY6lPvEstmOOGWi6QLZe7q/f37sw1GjluTGU84HhvSolwFkkHGBgD9xUm9TNXXGDqzVIsrTPw8uSAqbt3nASBtSTwOc80mIRbFPhxTTvVCOT12R84yARn24pkiXAtaIkQOjEW04oKK8pKxjsMg9vpVNsqm2I7A8knInvKjpbffedIPZxRUE+wAz24ork9jpPK4RjwlQP8Aw0Ur3ASNtnvjdngXGE9GbkJkKCkrUPmScY4I5H++PBpmZ19ppMEJe0s0rsFJSlpIPnHynmiijbNqg/IvqFl/snVquMKLeI8mZBTJiokF5UdeAFo5wk/3Fake+QGoam/wppQ3Zx13OR9cGiis4hTEnS4spCfhbe3FKVEqUl1S9w8YUeKKKKFjz1P/2Q==" width="32" height="32" alt="" />
+                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAgMAAwAAAAAAAAAAAAAAAAcDBQYBBAj/xAAtEAABAwMCBAUEAwEAAAAAAAABAgMRAAQFEiEGEyIxFEFRcZEyYYGhI2Kx0f/EABkBAQEAAwEAAAAAAAAAAAAAAAUEAQMGAv/EACURAAEDAwMEAwEAAAAAAAAAAAEAAgMEBRESIUETMXGBIkJRYf/aAAwDAQACEQMRAD8AXqcQVq+k/FWFrw244jVoOgecb/Hc1ujiyk/xtyQOwG9cXNy1i7fnhLrjmkiEIJgwY/ddjJcCfCTu/RoInFmC/gLO5Hghppk+Fu2nX0oLiknpBT26T2JmsZdYopnp39qa2cx1vkOH2tTYQ/zAGm3N1q0mVBJHYwN/SKzl6hm9YRcMIhsoA9yNiT96BorpN1nwzHP54VNuhZWQB5CXl5a2KMW6hSHfHlwKSuOkJgymJ3nYz5RRVnmLYAq2oq91Y3PdYkteHbL0cbdhlWrlqUr1kf8AKp8g1bv3UJZfUVnRoBAE9u2n2rS3DY0zVVevpYYU464ltLfUlah2Pl+6Bp5yXack5/q8XiginjM7ttO59Je5y6Q1xW4oM3RFharNuoLBCVhRBV2gaj6iaMFb2hwKVvW92hS1KUWy4npO39fz+amRlMU3j2kqfS7kroNc4wehEypPvI/Jq4vAhbEsgFChII7UZJCWzOcSR25Sln0Glbp4JCXXEKLFLLgaZuUv+SlOJKe++2me33oqbiG36lE0VrJeOSlixqfS1tn6yUj5roXvhFNrCnCoEHYtyP8AaKK3RuIcCEdJEHsLT2ISGw3DjGayeas05S7ZyFm6FN625Ry1TA06vKPIirrhbKnH5B3CZd98ODYFbIEK2iOoyCPMUUVfU/OV4P1RtnPTiiLdtex9c+VHxM41zHOW4Vp9SnSfiaKKKkXR5X//2Q==" width="32" height="32" alt="" />
                   <div class="infos">
-                    <div class="name">Break Me (feat. Karra)</div>
-                    <div class="artist">Trivecta</div>
+                    <div class="name">Whenever, Wherever</div>
+                    <div class="artist">Stockanotti &amp; Marc Korn</div>
                     
                   </div>
                 </div>
               
                 <div class="track">
-                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAYHCAME/8QALRAAAQMDAgQFBAMBAAAAAAAAAQIDBAAFEQYhEhMxQQcVUXGBFCJhsSMyQpH/xAAXAQEBAQEAAAAAAAAAAAAAAAAEAwUB/8QAHxEAAgEEAwEBAAAAAAAAAAAAAQIAAwQREiEiMVFB/9oADAMBAAIRAxEAPwCpoUhtJUtQSkDJJ2AFcLLqax3OWuNb7tCkvozxNtugnbr7/FQ3xz1kvPk0CU4lttIEppvbmFXYn0x29TUq0/b7qq4qXb4b6m2yFjCSOEdQd6kSAOTOZYnqMzWKfFHTi3boGHnJDFvALjrKeIKPEEqwPQE/26dcU5JmNvsIdYcS40sBSVpOQR7isPTrh9Fd7k3EediQ5AIKW9spJyRjuM9qcfC/VLsV+Pb7TdpDElauHlSE5ZX6Y3OD8YqbMyc4yJZArjHhmq3ZG3XeilvS9483hrU4plTzSihzlqyMjrRVUdWGRJspU4Myzo5Pm+qlSrm+HVE8SyoZyr5qw6m1vpqxREqm2uVIkDAQ6wrloWeHAA2x0/56HpUS0AWvqnlqKtu1Vu2WK33eK4xKjIdbWg7L3wfX3rMuaoWrh/Jp2lAmjshwZMZ9y0zqGRxN2q4MSHnTzHVywrYoUEgAjAwooP54T64HWZBhSEhjSmn58S6B1Jaf+u5vEgD7spwADn4xShNQ5abnMhpACmXSAcZOx2pq0y1c7unltOKjkjd1JwfinVHKDYeQNNA5KkEtGHwkbckanKXpslptP2uJQ8Ukq7k46/qivd4WWK3onSWxeFifFeI4OEBKh+zRQ6hbbqeIylTXXsOZMtMzWYUw87LaFjrjoaqWlL6vzgFtaVsrb/yRjI9+lFFXurdGyxhLW6qIQg8ik4zZZ+pZrjrc9bq3Dn+Rsjiz+B0xTzZmolviAICQ53oooF2xyFmtZqNC37EdmZbrXrV16K4sk52z9vEaKKKS1IMAT8hkcqSB9n//2Q==" width="32" height="32" alt="" />
+                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAQUBAQAAAAAAAAAAAAAAAAMEBQcIAgb/xAAwEAABAwICCAQGAwAAAAAAAAABAAIDBBESQQUGBxMhMVFhFCJigQgWJDJCQ3Kh0f/EABoBAAIDAQEAAAAAAAAAAAAAAAQFAAIGAQP/xAAkEQACAQMDAwUAAAAAAAAAAAABAgAEERIDBTEUI1ETQWFxof/aAAwDAQACEQMRAD8AzYyN7hdsbiOzbpWnpruO/hqMFv1x3N/fJaW+HvA3Z5C4gYvFTcx3Ct2lqgyNx4FxI5oR6wKxUjiMl29mQODzMKtpqa5xQ6Qw9ohdN56WzxuIakMt+yKxz6dluivdHKcQAscuihanCDwsq9d8QjT2nMXLfkxcYXtBLo3hvUsKFofbc5vyDUBobffxZepCK0tX1FytF9bT9LqYXvEdh9UBqNDHjId4iXgB3HRWxSRzzQjADbqqT2MlzdS4bNv9RLxt3CtbR1dK2JzXkWw8iwf4k9QO4Zp6YE06W8R1W1DoWlr3lo6kFQs+kIA4h04xe6K1wnB3sTHH+C89V0lO55BjaDl5VVFhyKAJB7Xa2nk1KqA2QPO+i4W9SFC7T6aKLU+csAuJYxy9SE4owAky+9jvj6lRR1E0bMLJ5GDo2Qgf0nsVZFu2bys0kH/mGSi3tcoQvfERUHI9522tpyPNW6Vz5SN5X4Z9EjNVNteGrri+5+94tbLkUIUxEtk3mIvmMkDmyzzPdcWBfdtvfNCEKAThYnmf/9k=" width="32" height="32" alt="" />
                   <div class="infos">
-                    <div class="name">Good Life</div>
-                    <div class="artist">FAST BOY</div>
+                    <div class="name">Slide (feat. Frank Ocean &amp; Migos)
+Anstößiger Inhalt</div>
+                    <div class="artist">Calvin Harris</div>
                     
                   </div>
                 </div>
@@ -2366,7 +2367,7 @@
                   
                   <div class="name">
                     <span>littlebyteorg/appledb</span>
-                    <span>starred 21 days ago</span>
+                    <span>starred 22 days ago</span>
                   </div>
                 </div>
                 <div class="field description">
@@ -2413,7 +2414,7 @@
                   
                   <div class="name">
                     <span>backzso/tweetdelete</span>
-                    <span>starred 26 days ago</span>
+                    <span>starred 27 days ago</span>
                   </div>
                 </div>
                 <div class="field description">
@@ -2460,7 +2461,7 @@
                   
                   <div class="name">
                     <span>RSickenberg/polaris</span>
-                    <span>starred 27 days ago</span>
+                    <span>starred 28 days ago</span>
                   </div>
                 </div>
                 <div class="field description">
@@ -2493,7 +2494,7 @@
                   </div>
                   <div>
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/></svg>
-                    135
+                    137
                   </div>
                 </div>
               </section>
@@ -2540,7 +2541,7 @@
                   </div>
                   <div>
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/></svg>
-                    26.7k
+                    27k
                   </div>
                 </div>
               </section>
@@ -2761,7 +2762,7 @@
                   <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                     <circle class="gauge-base" r="25" cx="28" cy="28"/>
                     
-                      <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="0.7638603696098745 155"/>
+                      <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="0.848733744010941 155"/>
                     
                   </svg>
                   <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)"><g xmlns="http://www.w3.org/2000/svg" transform="translate(5 4)" fill="none" fill-rule="evenodd"><path d="M46 44.557v1a2 2 0 01-2 2H2a2 2 0 01-2-2v-1" stroke="#731237" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M.75 40.993l.701.561a2.323 2.323 0 002.903 0l1.675-1.34a3 3 0 013.748 0l1.282 1.026a3 3 0 003.71.03l1.4-1.085a3 3 0 013.75.061l1.103.913a3 3 0 003.787.031l1.22-.976a3 3 0 013.748 0l1.282 1.026a3 3 0 003.71.03l1.4-1.085a3 3 0 013.75.061l1.429 1.182a2.427 2.427 0 003.103-.008l.832-.695A2 2 0 0046 39.191v-1.634a2 2 0 00-2-2H2a2 2 0 00-2 2v1.875a2 2 0 00.75 1.561z" stroke="#EB355E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 31.609v.948m-38 0v-.992m25.04-15.008H35a2 2 0 012 2v1m-28 0v-1a2 2 0 012-2h6.007" stroke="#731237" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 8.557h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6a1 1 0 011-1z" stroke="#EB355E" stroke-width="2" stroke-linejoin="round"/><path d="M4.7 10.557c.316 1.122.572 1.372 1.71 1.678-1.136.314-1.39.566-1.7 1.69-.317-1.121-.573-1.372-1.71-1.679 1.135-.313 1.389-.566 1.7-1.689zm35-8c.316 1.122.572 1.372 1.71 1.678-1.136.314-1.39.566-1.7 1.69-.317-1.121-.573-1.372-1.71-1.679 1.135-.313 1.389-.566 1.7-1.689z" stroke="#EB355E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 5.557a2 2 0 002-2C25 2.452 24.433 0 22.273 0c-.463 0 .21 1.424-.502 1.979A2 2 0 0023 5.557z" stroke="#EB355E" stroke-width="2"/><path d="M4.78 27.982l1.346 1.076a3 3 0 003.748 0l1.252-1.002a3 3 0 013.748 0l1.282 1.026a3 3 0 003.711.03l1.4-1.085a3 3 0 013.75.061l1.102.913a3 3 0 003.787.031l1.22-.976a3 3 0 013.748 0l1.281 1.025a3 3 0 003.712.029l1.358-1.053a2 2 0 00.775-1.58v-.97a1.95 1.95 0 00-1.95-1.95H5.942a1.912 1.912 0 00-1.912 1.912v.951a2 2 0 00.75 1.562z" stroke="#EB355E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle stroke="#731237" cx="16.5" cy="2.057" r="1"/><circle stroke="#731237" cx="14.5" cy="12.057" r="1"/><circle stroke="#731237" cx="31.5" cy="9.057" r="1"/></g></svg>
@@ -2937,7 +2938,7 @@
                   <span class="prefix">Great</span> developer
                   
                     <span class="gh">
-                      ranked 2.02m out of 262m users
+                      ranked 2.03m out of 263m users
                     </span>
                   
                   
@@ -3106,7 +3107,7 @@
                   <span class="prefix"></span> Influencer
                   
                     <span class="gh">
-                      ranked 505k out of 262m users
+                      ranked 505k out of 263m users
                     </span>
                   
                   
@@ -3431,7 +3432,7 @@
           
             <span>These metrics do not include all private contributions</span>
           
-          <span>Last updated 7 Dec 2026, 06:46:30 (timezone Europe/Zurich) with lowlighter/metrics@3.35.0-community.1</span>
+          <span>Last updated 8 Dec 2026, 10:30:12 (timezone Europe/Zurich) with lowlighter/metrics@3.35.0-community.1</span>
         </footer>
       
 
