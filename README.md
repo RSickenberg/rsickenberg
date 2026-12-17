@@ -1,9 +1,6 @@
 <h1 align="center">Hi 👋, I'm Sickenberg Romain</h1>
 <h3 align="center">A software developer passionate about mobile (iOS) and web technologies.</h3>
 
-
-- 🛫 I’m currently working on passing my ATPL. (Airline Traffic Pilot Licence)
-
 - 🌱 I’m using **Laravel, Symfony, Drupal, Nuxt, Vue JS / React, Swift and if time permits, Machine Learning**
 
 - 👨‍💻 All of my projects are available at [https://rsickenberg.me/](https://rsickenberg.me/)
