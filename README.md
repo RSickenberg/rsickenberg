@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **iam@rsickenberg.me**
 
-- 📄 Know about my experiences [https://rsickenberg.me/static/pdf/onepage.pdf](https://rsickenberg.me/static/pdf/onepage.pdf)
+- 📄 Know about my experiences [https://rsickenberg.me/assets/pdf/romainsickenberg_resume.pdf](https://rsickenberg.me/assets/pdf/romainsickenberg_resume.pdf)
 
 
 ## 🔔 𝙼𝚢 𝙻𝚊𝚝𝚎𝚜𝚝 𝙼𝚎𝚝𝚛𝚒𝚌𝚜
