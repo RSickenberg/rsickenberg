@@ -1758,7 +1758,7 @@
           </h2>
           <div class="field">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/></svg>
-            2196 Commits
+            2198 Commits
           </div>
           <div class="field">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M2.5 1.75a.25.25 0 01.25-.25h8.5a.25.25 0 01.25.25v7.736a.75.75 0 101.5 0V1.75A1.75 1.75 0 0011.25 0h-8.5A1.75 1.75 0 001 1.75v11.5c0 .966.784 1.75 1.75 1.75h3.17a.75.75 0 000-1.5H2.75a.25.25 0 01-.25-.25V1.75zM4.75 4a.75.75 0 000 1.5h4.5a.75.75 0 000-1.5h-4.5zM4 7.75A.75.75 0 014.75 7h2a.75.75 0 010 1.5h-2A.75.75 0 014 7.75zm11.774 3.537a.75.75 0 00-1.048-1.074L10.7 14.145 9.281 12.72a.75.75 0 00-1.062 1.058l1.943 1.95a.75.75 0 001.055.008l4.557-4.45z"/></svg>
@@ -1841,7 +1841,7 @@
                 <div class="field ">
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M2.75 1.5a.25.25 0 00-.25.25v12.5c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V4.664a.25.25 0 00-.073-.177l-2.914-2.914a.25.25 0 00-.177-.073H2.75zM1 1.75C1 .784 1.784 0 2.75 0h7.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V1.75zm7 1.5a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0V7h-1.5a.75.75 0 010-1.5h1.5V4A.75.75 0 018 3.25zm-3 8a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z"/></svg>
                   
-                    3.08m added, 4.23m removed
+                    3.26m added, 4.31m removed
                   
                 </div>
             
@@ -2010,7 +2010,7 @@
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 01-1.484.211c-.04-.282-.163-.547-.37-.847a8.695 8.695 0 00-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.75.75 0 01-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75zM6 15.25a.75.75 0 01.75-.75h2.5a.75.75 0 010 1.5h-2.5a.75.75 0 01-.75-.75zM5.75 12a.75.75 0 000 1.5h4.5a.75.75 0 000-1.5h-4.5z"/></svg>
       Recent coding habits
       
-        <small class="h-details">(computed from last 41 commits)</small>
+        <small class="h-details">(computed from last 39 commits)</small>
       
     </h2>
     
@@ -2127,8 +2127,8 @@
                 </div>
               
                 <div class="entry">
-                  <span class="value">3</span>
-                  <div class="bar" style="height: 16.666666666666664px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                  <span class="value">1</span>
+                  <div class="bar" style="height: 5.555555555555555px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                   14
                 </div>
               
@@ -2200,43 +2200,43 @@
                 
                   <div class="entry">
                     <span class="value">2</span>
-                    <div class="bar" style="height: 5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                    <div class="bar" style="height: 5.555555555555555px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                     Sun
                   </div>
                 
                   <div class="entry">
                     <span class="value">1</span>
-                    <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                    <div class="bar" style="height: 2.7777777777777777px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                     Mon
                   </div>
                 
                   <div class="entry">
-                    <span class="value">20</span>
+                    <span class="value">18</span>
                     <div class="bar" style="height: 50px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
                     Tue
                   </div>
                 
                   <div class="entry">
                     <span class="value">6</span>
-                    <div class="bar" style="height: 15px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                    <div class="bar" style="height: 16.666666666666664px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                     Wed
                   </div>
                 
                   <div class="entry">
                     <span class="value">7</span>
-                    <div class="bar" style="height: 17.5px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                    <div class="bar" style="height: 19.444444444444446px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                     Thu
                   </div>
                 
                   <div class="entry">
                     <span class="value">4</span>
-                    <div class="bar" style="height: 10px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                    <div class="bar" style="height: 11.11111111111111px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                     Fri
                   </div>
                 
                   <div class="entry">
                     <span class="value">1</span>
-                    <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                    <div class="bar" style="height: 2.7777777777777777px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                     Sat
                   </div>
                 
@@ -2272,19 +2272,10 @@
             <div class="tracklist">
               
                 <div class="track">
-                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAHAAAAgEFAQAAAAAAAAAAAAAAAAcFAgMEBggB/8QALRAAAgEDAwIEBAcAAAAAAAAAAQIDAAQRBRIhBhMHIjFBUWFxkRQVQ1KBocH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8A6SlUruODWOST7GjqoOvTuqNCzJILaQqynBB2nBB+NKbWHivDpc991beaPBFYxd6OIyGSV+ckY4z8SeaENc7vgcfWvMP+0/etPiuui7OaST87uZL27XYw/GSyHEmPRR5V+uBik74szQ2b3Vt0jrl8BaS4ubeW7m7iuo2MVZj5hn1GTzyOKo6RViVB5FFRPSFyb3pTR7lt26azic7jk5KjOaKI2nV4TPpl3Eql2eJlCgeuRSi6h6MvLuGNY9Nu2YKFOHUDFOlqx541dCrKCp9qjVIFPDm+GoRk6dL2m29xmn+/AX/asX/hxqV3qV5NLZqRIzbd29uD7nkU93s4cY7a4+lVRwhFCooCiiVEdO2LafoGnWbqA1vbpGQBgZAx7nP90VN9viiqiRNWZQ2PLjPzooqKxis2f08fzVcaNjz7c/L0oooLoSiiig//2Q==" width="32" height="32" alt="" />
+                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAMEBQYHAv/EADUQAAEDAwIDBgIJBQAAAAAAAAECAwQABRESIQYxQRMUIiNRYQdCFRYlUmJkcpHBgaGy0dL/xAAZAQACAwEAAAAAAAAAAAAAAAACAwEEBQD/xAAfEQACAwABBQEAAAAAAAAAAAABAgADEQQFEiExQVH/2gAMAwEAAhEDEQA/AKfd7w6mZcGNUsvd4dAdExwY8Zx4c42G1VyZKuCVBQuM0JJ8XnrP807urfY3W4rTlR7y4Tk9NRruyw5l8lLYt0JySUJ1KCceEdCSdhvUbnmW20nt+xvHkv7By7T9R5jWrb0+akbhcJWEhufKynfIcUMj961uy/BuHcbUHr3fjCujmPJZSlaG/TJOCo4HIY/rVG494QicOIDP0j2s7ShSkkaW1JI3KDjKt+g5cjyzSzfWGA33O7LFB0EZ+yqWm4TVXeCFTpSgZDYwXlHI1D3oppaE/bUAfmG/8hRTiBsipznuWG4PIfu01BTt3hz3+Y7VqnwjWxBsV9aAZMx1SHUtIx2hRgjPuM9PXnzrILusJuE5aVlBL7qQn31nNSPCvEy7NerdMebLzEQLR2aDpUUKznf136+lKdCwwRiXLVYGYbhmppefl3ta2CWNK9QWgnKlaRjbonr/AGrr4xRYq+FrDIkhK5ynFJSvBJUnGVDKhqKc4xn1pijjzhNWp9Ua4LeVqIaUEoCTgAbg7/xuaz/jbjK5cQusd7f1IY1dk2kABoKOcD16DJ32qrxuO6N5mv1TqFPIrUV/JDQoJ+sEFSACgyWzz/EKKQs8p03i3p1bd5a5/rFFX8MwlKyTvMCS9OmhuK+SXlqB7FX3j7VFN264ZGYEzHXyVf6oooVJjLkG7FV2+SvGLbPx+hX/ADSC7XciQRAmkdPIVy/aiijBiO0SW4etUtN6t5NvlpxIbJUphXLUN9xtRRRQExyjxP/Z" width="32" height="32" alt="" />
                   <div class="infos">
-                    <div class="name">The City Holds My Heart</div>
-                    <div class="artist">Ghostly Kisses</div>
-                    
-                  </div>
-                </div>
-              
-                <div class="track">
-                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAgMAAwAAAAAAAAAAAAAAAAcEBQYCAwj/xAAsEAABAwMDAwMEAgMAAAAAAAABAgMEAAURBhIhEzFRByJBFCMzYRWBQ3GR/8QAFwEBAQEBAAAAAAAAAAAAAAAAAwIBBP/EABwRAAMAAwEBAQAAAAAAAAAAAAABEQIDIUESMf/aAAwDAQACEQMRAD8AxmpJcW8ajk3WRNk9ZbS3Eq3BnpJ3rCVpA43HgEDGM/vIlwrwI2m+m3cJrbM6N9EhmWv2bj/kKMlOcpBBAxjvnNKq7ynZM1SnSAkJISlIwACScAeMmm1N0em52zRs6ZFWps2dKXzuykqBJTnByDtWknNcz1v9o6y8gv7td77Z7m2za9R3H6NQ+z05DoSlKgARgY74+M00vT1m5fTtLk3SdFl/mDiEIwcEFW4q9yycfOT2qPb7DbI6nGVQ0mO4kIWEjJT4I57g8963cO5KsNsZTdkh1hH4pjX3Dt844KsfKTg45B+SmL4kyfmOir1nqC8Wj1ImjS0+THhSgzIDbLqghWME8A+33BQwPOKK4+qjcVesre5bXzl5tsMuJOUBZ93xzg7hjiirSIbF7qG2iHqmdbIjpfS1JVHQvGN+FbQcfGa9GalegztDTdItOLj3mzqYizOmQFKQltKQsY7jIAz5pUCDGlevjUBKCiOq97VheOwdJP8AXFVitUT7f6t3W4XJfX/kXnGXiOy2XCNik44wMII/1WSo1OM3+jrHJbblwFXBxaVtK6a1nKmjjuKnQtPxbPYZ6L9cpDkAoJcd3DCcdlg8ncM8H+iCK6rRKkt3sGOwl5tXGC6pO4fPCUmqj1vvZh6YYtUeOpsTXPuHOUoSkg7c+ScfHYGjx64LnxUpJbrWo9S6Pkxyw9MXKEFwR1hKHC04ktqGQADsWkEY7poqDo3pN2vRX1MYDbdn5CXW0ElYBaA348FJwO//AGilBQ7rBomMr1ImX2XFmtFycZMVtLCt6CpRIUrA+CeQTiqP1Z0lEsOlrJEnW5K7u3sYalsIOx5KFFQwMcKPcjvz4FFFRrdVZb4zDqvEy0upeWy9FbbVhxx0lAQeOP0ec4rP6gvTupmk9SSyiIlYIbJA6hHnzzRRV61OlbH4Gk4F1iXeIq3yZSIjMhrrJYUemodQY3EcYP7ooopGwD//2Q==" width="32" height="32" alt="" />
-                  <div class="infos">
-                    <div class="name">Take It Off</div>
-                    <div class="artist">Kesha</div>
+                    <div class="name">Make Me Move</div>
+                    <div class="artist">Culture Code &amp; KARRA</div>
                     
                   </div>
                 </div>
@@ -2299,28 +2290,38 @@
                 </div>
               
                 <div class="track">
-                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAwADAQAAAAAAAAAAAAAAAAUGAgMHBP/EAC8QAAEDAwMEAQIEBwAAAAAAAAECAwQABREGBxITITFBYZTSFiJRwSMlVXOSs9H/xAAZAQACAwEAAAAAAAAAAAAAAAADBAABBQL/xAAfEQEAAgICAgMAAAAAAAAAAAABAAIEEQMSITFBQlL/2gAMAwEAAhEDEQA/AHm6W5Gp7Dry6W623LpRGSjpo6LauOUJJ7kZ8mpQ7v60GP5uPp2/trLe6Ktzc28qx2Jb/wBaajILLTU+M5MZU/GQ4lTrIVxK0A9059ZHatbj4q9B1M2/I9k3LQbw6y93ZP07f21mN4NYf1YfTt/bWl676MXEeZ/CzzLy1KSiQhzuhJTgK4lWOXLvjuAO1ZR3dOR7Y2ym02p+Z0kJ6j0gkcxjkSQrJCu58DGceqnWv4k2v2lftfuPqW/64ttuuFwDsV0r6iOigZAQT5Az5FFTe1iox3nhu2+MliF1HUstIXyCUdMgfmPk+yfZopLKqdjRqNY69fe443Utr0ncK59NpSgtTeD+v8NNJFaHuSUocMdXFffHxXZb3c7eNZSYa2QuUFIBKk9gSkYINeWZPgs3i5NcXcRpHDo44jASMnsf1z390euX1CpAOKWWyzlD2j1paSUpJWryMYxSqRpxaFEBAzXUptzhOSFKYafbb9AgH9680u926K3ykwVvfKMCjVyF+IC3AHpk7tBa3Yu4ducW2QAHM/4GirDQWprZO1fCjQ7c+06sLwtZThI4nPiiksq277SO4tdVTcrtR6DZvF3lTTIfR1+PJCeHFWAAPI+KTu7bSI633bbLbSp3HJLjQBJ990/8oopY97hmgkTz9AX+OtpbIZlpKj1EpXxIGCRjPzgUuuGktUOMlDdpUR/dSP3ooopd3OHjCvib9tdIX+36wiTLpanorLIWS51EqScggDAOR5+aKKKq9mztl8dAJ//Z" width="32" height="32" alt="" />
+                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgABAAIDAQAAAAAAAAAAAAAAAAcIBAUGA//EAC4QAAEDAwIDBwMFAAAAAAAAAAECAwQABRESMQYhQQcTFCJRYXEIkaEVFiNSgv/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwC1NKVqr5eIVsQhmVJbakyUrTHbUfM6oDZI69KCN7f2sKm8UPRG4o8E3KSxkuDUUHy68YznV0zsdutS7VOm1O2XiqbCfD7dxM+IlOFHuyk6SQo7ferZW25surYhvuNouCme8LIPMpBwSPUZoNnSlKBVcu0jiKZN7WXn7RpUixRigOFOpKF7LPpnz4/zVjarTNTdOATxNb77aFyI141lu5NElJV5inmfdXMHBoMm48WIlW6HLfgtPS4spp2UkowmWQFDOB/UFP2r3/dc79VgcUTiS3Fm9ySlOB3Sk/yIA9hzHvXCWa6MottymywUpCkpSFnGk/HXfpXa2lqbxbwixY7NaXPFOTVSX5klJS21qKsLGNxpO25PLFBYptaXEJWhQUlQBBGxFKx7ZEEC2xIaFFSY7SGgo7kJAGfxSgyqiv6jZDrfAjDDS1IRJmttuFJx5QFKx9wKUoK2O+Ie8PFWypTmCopxzWPUeuxPxmpu+nO4Sl3i5wnshow23NOrICkqIz8nV+KUoJ5pSlB//9k=" width="32" height="32" alt="" />
                   <div class="infos">
-                    <div class="name">Fireflies</div>
-                    <div class="artist">Owl City</div>
+                    <div class="name">telepatía</div>
+                    <div class="artist">Kali Uchis</div>
                     
                   </div>
                 </div>
               
                 <div class="track">
-                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAUGAwcE/8QALRAAAQMDAwIFBAIDAAAAAAAAAQIDBAAFEQYSITFBEyJhcYEHFDJRFUJikaH/xAAYAQEBAQEBAAAAAAAAAAAAAAABAwQCBf/EAB0RAAICAwEBAQAAAAAAAAAAAAABAhEDEiExMkH/2gAMAwEAAhEDEQA/AKuNa48BtTUNkMtKVu8NP4g98Dt8Uh1ZeWrIWRJbQ604kq2LRwog8Ddng/FK7JqQtsR5KESEoaPhvxlk7MYz5SrorjOM47cVaWRpnVt2eiymC/p1UNTilR0pcdC1dN6Tko4Cu3UUxyqS4ZXiafSPuuqrdLjsN28F9a0F55DYx5cfiT282AfTNTtxutqSDNQ3LfnuKSfvmFhCQ5325GSO2PTjFNm/pfIOh06gYfluypchUZq2R2AFOt+KQOh67UlWAO1OtPfTlbLraXIS3pDW1ZaU2sONp64KSSB/rmuHcnaXSlKKr8IiPcnW5qjGiNQ1IXsemsJU8tAUc/24TnJOaKsLnZJNtXMetb60SZLy1LKcoDaAM4VjsOe3NFTey+vR2i/DTU1hcud5fRCjoeW02oOFtB8Nr9NoGACs8ZVz+qtPo/ZBYNG6qmXPa0qU+phSiQ35Up2jnt5lmm4bkTFpXGbdLafKV7cjHxSHWWnrhcmotqsaVtsOr8SZLVgAZIJ2gnrxycfr1oa0exWMWyn1DdGtL3fQenIio7DK3fOHdyiEgBACcf2JWeTT/Ujv8LEuUltQE24LCGsdUpCQM/HJ9yK5Ho1hyPrqci+2s3BcXH2LstatjOxQ5BIJyeuR3981Rau1DPYuSxqFlhNvdVtjy2goIaB6JcByUn/LofSqQyJhKDp0I7j4rMF5bC20OJTnc7wke/pRXk1leFWVyJGYdjMl9AWZDqN6QO+AD5vfpk0VR5Yp+mVYmjsk6OYoAZWY46ApSAB/zFYJbmIUrxpLTySOAtvBHrkGiionoGD6VPJDSgyVHkH27155SBLjFubHStKk4UgjIV8UUUUJxXWWjTBmmTb2HX4LAO2OpWRyD+Gf0edvSiiis85U6FQi+s//2Q==" width="32" height="32" alt="" />
+                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAwACAwAAAAAAAAAAAAAAAAYHAwgBAgT/xAAtEAABAwMDAwIEBwAAAAAAAAABAgMEAAUREhMhBjFRB0EigZGhCBQyUmFx8P/EABoBAAICAwAAAAAAAAAAAAAAAAMFAgQAAQb/xAAmEQABBAAEBQUAAAAAAAAAAAABAAIDEQQFMTISFCFBUWFxgbHx/9oADAMBAAIRAxEAPwC1dQ3i6xLrNajEojoQjQra1c/D2898fPivMi+XtW/pTqUl1QSna9gtIxnHgmn+sEuVHiNbkp5tpHbKlY+laKZR4tlBoiBP2kRnrKRMfjxWI8mPJCNZLzScSOwJSAcgA+cd8jsRXdd/u7eCFFxkICi9sYz8QB4x49+1JHSEuJb/AFimOSVvM27ZdTFfKlFC1rXkhRPbIyeffHaro2tDqErbUlaFDIUk5BH8GhxOLhZKNLIyA0Yunr+JVst1ly50JmQ/pcO7vNloDOMaR5B5z8qKbKKKls8zXusClzUs9TJ4R1GywVcNsA48kk5+1VPP+zUf9W7Rt9QxbkrXofToSsHhC0jBBHgjB+VCm2JlkfDzQDvBr3WadY2ZNghPvTjCcfQrbWmPue/6jg9+Uimb07VEt0Ry2NXBU1a3lOtnaKdCcAEck9iD9ancfr2Baen2I3UsZx38k06EvoKQkhR40g+47A1SOgYMKTabbf4zD0ZybHD4ZWsK0pWAcEge/B/usiDatqtZg4tjdHPeprSu/wApwoozRRVzqwblSv8AEEJB6dgusPFoB5TepJwoKUg4I+h5ooqD9pTLACsQ2lq/fX3pawm5SkmPHRhLAJUUnGBzityvSrcb9NemUOqSVCA1jH7dOU/bFFFRjFClbzVoaA0Jq3KKKKIk9Bf/2Q==" width="32" height="32" alt="" />
                   <div class="infos">
-                    <div class="name">ily (i love you baby) [feat. Emilee]</div>
-                    <div class="artist">Surf Mesa</div>
+                    <div class="name">Smash My Heart</div>
+                    <div class="artist">Robin Schulz</div>
                     
                   </div>
                 </div>
               
                 <div class="track">
-                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAYHBAUDCP/EADIQAAEDAwEECAUFAQAAAAAAAAECAwQABREhBhIxQQcIExQiI2FxUWKBkaEyM1PB0fH/xAAZAQACAwEAAAAAAAAAAAAAAAABBQIDBAb/xAAfEQACAgIDAAMAAAAAAAAAAAABAgARAwQTITEUIjL/2gAMAwEAAhEDEQA/AInGjtk+aVBPypz/AHWxMWNvDxvbuP4xnP3+FOV62DuNnjtyFhqTDc/blRlhxpfsoc/Q4NLy4ikHUGunxsriwYwC3Oc5Gj5TurdKeeUj/a8Xo0UFOFvY13vLH0xrTvB2FvNxsjlzhMtOstoLimwvzN0a5Cca6a6GlB1up2p6B8hKShdWZSo3SYtTSgAqIpHiHIutg/XFFaerYwtfSQoNYyIilH2DrZP4opDv1yzHmFNMmxm3zlqUpDsdpUZ7R5lI8pwfM2fD9RimK7p2ZmtJvNmlohLaKVPQnU72NcEpJ4jB4H81G47BTjCjW9pKwP1nFNfin1OjNoBn0za02WQ3bU2y9xFvoUkqSy6GyoY4Yzrr8Kj+0ew09dyuEhlgMRe8OKLkghlCAVHHiUQOGtKMYPo0jrc01wjX8Vuvtwux7Nm69r27aRud5ClKSOWEqJA+1VHXzo1qZrxOoUh+5UOr1As8Lbh1MW5quFx7m5vGMye7oTvIyO0VgqOccBj1opL6G7xc4m2zS2ZjnjDbJSrxJ3VvtJUAngNCRnlRS3bRhk+xinY/cjiLusc67Gz+0cGLKccurD0hncKUobIByfU8Pf8A6Cim/M9ewcjTttdJDMAuizWWJHS5jPakunTODrz1POle5bSSLhOkS5CgXnlla8aDJ9KKKHIwPUkMjeyndWJabr0lLYebbdSiGXglwZAKXWiD7jiPWiiilO2xbJZlTMSbM//Z" width="32" height="32" alt="" />
+                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAgIDAQAAAAAAAAAAAAAAAAQGCAIFBwP/xAAwEAACAQMDAQYFAwUAAAAAAAABAgMEBREAEiExBgciQVFhExQycbEjQqEVgZHB4f/EABcBAAMBAAAAAAAAAAAAAAAAAAIDBAH/xAAdEQEAAwEAAgMAAAAAAAAAAAABAAIhAxExBBJB/9oADAMBAAIRAxEAPwCAdiO6m49pKsGaH5YLiT9XcVlXzO4DGc/812Tu87m1sl+p7vcKtZpYCwjXYRj0P3/jW07qrvMlgEV0pJaSqjPLueJN3OVx0HlqXVlxWRWVZThuWUEjTXmuSoQcj0k8USbYpRtBPVudZUlcikojAvzkrzqMVP6koIkRWc+EFgC32Hnr2tytFL4s5PvobARlRTZsO0fz0tAqUNF8zCxYNHkBpDjqOemjT5mqRSSrCwdvhkIp4G77/wC/LRpKEdVQycJpe2cUCKZMpuHMMjYb36jp6eulJe9z5e8z0dBQx1ESAKvxJSHBxkkjkYHHprTdn+3dyWjSludooblRA7ts8G9lB64JyRqLXCvt1yvlzqrXbIrbMqsqMJWG4sQAMDgKFBHv99EfLbCP5JLPr6x/+qwyRVNwuE1JW15bdUSSTkSIC2cRDy29cDGrB90dwS99iKGqesNZUIXhklf6mKsQCeOuMaq9WW6aWJ6mCOeQorPIYNkkXuTjkZ68gHUx7uu10tFbAi1iwvE5WEFgGAI8W4DyJ/x66neh7chc7eGWiJiXO8kDpkNjRrl1r7d3BofA0NQvU4IcY/P86NaI6MeWJW63V1vis5LgLcB5kMed3l+36c6xS5RmV5oCH3/UHHUeujRrelRGQ+UJ7RVEDPvVNjn9yMy/jTkDQoXkUccbi3Jx/fnRo1FfMJtd2Ow3KnpKtK2kaphql8W+ml+Hnn3B/GjRo0VQhLP/2Q==" width="32" height="32" alt="" />
                   <div class="infos">
-                    <div class="name">Home Sweet Home (feat. ALMA &amp; Digital Farm Animals)</div>
-                    <div class="artist">Sam Feldt</div>
+                    <div class="name">Mirror</div>
+                    <div class="artist">SABAI &amp; Danni Carra</div>
+                    
+                  </div>
+                </div>
+              
+                <div class="track">
+                  <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAgIDAQAAAAAAAAAAAAAAAAYEBQECAwj/xAArEAACAQMCBQIGAwAAAAAAAAABAgMABBEFIRITMUFRInEUIzJCobFhYsH/xAAXAQEBAQEAAAAAAAAAAAAAAAACAwQB/8QAGhEAAwEBAQEAAAAAAAAAAAAAAAECEQMhEv/aAAwDAQACEQMRAD8A86Im9SYLd5G4Y1LGsxx71PsOZHcIY8hmOPeixI6LpAMC5Ehm6nhO35qJqVgtqijJ5hGabDJKIfoVGG5aqS8V5pnLkO2KGiSFhhvRUqa3O7Yop6HCciVY6VGXv7dFGWZwo9652tq87EIuw6mmKdba1TTJbSMryVKzPj1NJknOfG3fpmp9LxeFefP6ZpqSPbrIkq/MHYb1SRygGXiGzKeH3p8W1lkuvi5gkFvykziPjL5QbKvc0qatpq23MeGQT2j+qKUDBX+rj7T+PFTi9HfNyLMo4oaKy5whHmirER1s7YKcRMrZ8qQP1U6Kzu5LuRJ7aOS2YKB68dB4xRRWWnrNc+IZdNgeMW8kxKPCpRVDHCruP0cVTXliiyl43Abcbt1/gjvRRXZfmAp7WipqdhGpYqo9gT/tFFFaEyDR/9k=" width="32" height="32" alt="" />
+                  <div class="infos">
+                    <div class="name">bloodonmyhands (feat. Flo Milli)
+Anstößiger Inhalt</div>
+                    <div class="artist">Tate McRae</div>
                     
                   </div>
                 </div>
@@ -2937,7 +2938,7 @@
                   <span class="prefix">Great</span> developer
                   
                     <span class="gh">
-                      ranked 2.04m out of 265m users
+                      ranked 2.04m out of 264m users
                     </span>
                   
                   
@@ -3106,7 +3107,7 @@
                   <span class="prefix"></span> Influencer
                   
                     <span class="gh">
-                      ranked 505k out of 265m users
+                      ranked 505k out of 264m users
                     </span>
                   
                   
@@ -3431,7 +3432,7 @@
           
             <span>These metrics do not include all private contributions</span>
           
-          <span>Last updated 17 Dec 2026, 14:27:21 (timezone Europe/Zurich) with lowlighter/metrics@3.35.0-community.1</span>
+          <span>Last updated 17 Dec 2026, 14:30:37 (timezone Europe/Zurich) with lowlighter/metrics@3.35.0-community.1</span>
         </footer>
       
 
